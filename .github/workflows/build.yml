@@ -25,3 +25,11 @@ jobs:
         run: |
           chmod +x gradlew
           ./gradlew --no-daemon build
+
+      - name: Upload mod JAR
+        uses:
+actions/upload-artifact@v4
+        with:
+          name:
+RivalRebelsReforged-0.1.0
+          path: build/libs/*.jar
