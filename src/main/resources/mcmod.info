@@ -1,0 +1,16 @@
+[
+{
+  "modid": "rivalrebelsreforged",
+  "name": "Rival Rebels Reforged",
+  "description": "A community-driven, unofficial reconstruction project.",
+  "version": "${version}",
+  "mcversion": "${mcversion}",
+  "url": "",
+  "updateUrl": "",
+  "authorList": ["Rival Rebels Reforged Community"],
+  "credits": "Based on the original Rival Rebels project. Not affiliated with the original creator.",
+  "logoFile": "",
+  "screenshots": [],
+  "dependencies": []
+}
+]
