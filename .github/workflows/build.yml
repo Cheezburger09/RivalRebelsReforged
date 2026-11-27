@@ -1,3 +1,4 @@
+
 name: Build Rival Rebels Reforged
 
 on:
@@ -27,9 +28,8 @@ jobs:
           ./gradlew --no-daemon build
 
       - name: Upload mod JAR
-        uses:
-actions/upload-artifact@v4
+        uses: actions/upload-artifact@v4
         with:
-          name:
-RivalRebelsReforged-0.1.0
+          name: RivalRebelsReforged-0.1.0
           path: build/libs/*.jar
+
