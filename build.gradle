@@ -3,6 +3,7 @@ buildscript {
         maven { url = 'https://maven.minecraftforge.net/' }
         mavenCentral()
     }
+
     dependencies {
         classpath 'net.minecraftforge.gradle:ForgeGradle:3.+'
     }
@@ -52,6 +53,23 @@ minecraft {
             // Recommended logging level for the console
             property 'forge.logging.console.level', 'debug'
         }
+    }
+}
+
+processResources {
+    inputs.property "version", project.version
+    inputs.property "mcversion", "1.12.2"
+
+    from(sourceSets.main.resources.srcDirs) {
+        include "mcmod.info"
+        expand(
+            "version": project.version,
+            "mcversion": "1.12.2"
+        )
+    }
+
+    from(sourceSets.main.resources.srcDirs) {
+        exclude "mcmod.info"
     }
 }
 
