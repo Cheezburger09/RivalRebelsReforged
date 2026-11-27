@@ -23,6 +23,6 @@ public class RivalRebelsReforged {
 
     @Mod.EventHandler
     public void init(FMLInitializationEvent event) {
-        event.getModLog().info("Rival Rebels Reforged initialized!");
+        org.apache.logging.log4j.LogManager.getLogger().info("Rival Rebels Reforged initialized!");
     }
 }
